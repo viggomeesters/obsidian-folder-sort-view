@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- Minify the production build of `main.js` (no sourcemap); the development build stays unminified.
+
 ## 0.1.5 - 2026-11-16
 
 - Maintenance verification for Obsidian 1.15.1 on macOS desktop.
