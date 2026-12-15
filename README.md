@@ -37,7 +37,7 @@ npm run community:check
 
 ## Release
 
-Create a GitHub release whose tag exactly matches `manifest.json.version` and attach `main.js`, `manifest.json`, and `styles.css`.
+With the version bump merged to `main`, run `./scripts/release-local.sh <version> --dry-run` and then `./scripts/release-local.sh <version>`. It builds from a clean clone of `main`, runs `./scripts/check.sh`, tags the commit with exactly the manifest version and publishes `main.js`, `manifest.json`, `styles.css` and `SHA256SUMS.txt`. See [CONTRIBUTING.md](CONTRIBUTING.md#releasing).
 
 
 [Obsidian 1.15.1 assessment: checked source, local results and remaining host validation](docs/obsidian-1.15.1.md).

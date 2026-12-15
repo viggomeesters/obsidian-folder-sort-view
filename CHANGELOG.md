@@ -1,8 +1,8 @@
 # Changelog
 
-## [Unreleased]
+## [0.1.6] - 2026-12-15
 
-- Minify the production build of `main.js` (no sourcemap); the development build stays unminified.
+- The plugin file `main.js` is minified and smaller (3.5 kB instead of 5.8 kB); the plugin works exactly as before.
 
 ## 0.1.5 - 2026-11-16
 
