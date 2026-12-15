@@ -1,6 +1,6 @@
 {
   "name": "obsidian-folder-sort-view",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Read-only alternate folder/file navigation pane with custom sorting.",
   "type": "module",
   "main": "main.js",
